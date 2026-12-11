@@ -18,3 +18,7 @@ To find out if the tempo of a song affects its popularity, I would compare the s
 Questions:
 - Which video game genres have the highest sales?
 - Do games with higher review scores have more sales?
+
+How I would answer one question:
+
+To find out if games with higher review scores have more sales, I would compare the Metrics.Review Score and Metrics.Sales columns. I would organize the games by their review scores and compare their sales. I would then look for a pattern to see if games with higher review scores usually have higher sales.
